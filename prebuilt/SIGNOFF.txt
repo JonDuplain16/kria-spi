@@ -1,0 +1,17 @@
+PASS setup WNS = 3.187 ns, TNS = 0.000
+PASS hold  WHS = 0.011 ns, THS = 0.000
+PASS pulse width WPWS = 1.000 ns
+PASS one clock domain: clk_pl_0
+PASS no unconstrained timing paths (0 found)
+PASS all SPI pin flops in IOB (HDIOLOGIC) 
+PASS spi0: clock-to-pad 6.813 ns max (< 10), SCLK/MOSI/CS skew 0.044 ns (slow corner) 0.018 ns (fast corner)
+PASS spi1: clock-to-pad 6.791 ns max (< 10), SCLK/MOSI/CS skew 0.020 ns (slow corner) 0.033 ns (fast corner)
+PASS spi2: clock-to-pad 6.798 ns max (< 10), SCLK/MOSI/CS skew 0.022 ns (slow corner) 0.012 ns (fast corner)
+PASS spi3: clock-to-pad 6.784 ns max (< 10), SCLK/MOSI/CS skew 0.020 ns (slow corner) 0.011 ns (fast corner)
+PASS lockstep: skew across all SPI outputs of all 4 domains 0.049 ns (slow) 0.041 ns (fast); SCLK-to-SCLK 0.029 ns
+INFO clock-to-pad range over all SPI outputs: 3.451 .. 6.813 ns (fast corner min .. slow corner max)
+PASS methodology: 0 critical warnings
+PASS DRC: 0 critical warnings
+PASS all 63 ports have a package pin 
+INFO utilization: 4163 LUTs, 8 BRAM tiles
+SIGNOFF PASSED

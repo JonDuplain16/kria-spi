@@ -1,0 +1,9 @@
+// BOOT.BIN = FSBL + PMU firmware + bitstream + application (A53 core 0, EL3).
+// bootgen runs inside build/out (or prebuilt/):  bootgen -arch zynqmp -image boot.bif -w on -o BOOT.BIN
+the_ROM_image:
+{
+    [bootloader, destination_cpu=a53-0] fsbl.elf
+    [pmufw_image] pmufw.elf
+    [destination_device=pl] system.bit
+    [destination_cpu=a53-0, exception_level=el-3] app.elf
+}
